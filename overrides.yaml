@@ -1,0 +1,23 @@
+# Local additions on top of the JustDeleteMe snapshot in upstream/.
+#
+# aliases:  extra domains that belong to an existing site. Scanners such as holehe and ignorant report the
+#           domain they probe (protonmail.ch, office365.com), which isn't always a domain JustDeleteMe lists.
+#           Key = domain, value = the site's id in dist/accounts.json.
+#
+# sites:    new sites, or fields to override on an existing site (matched by id). Any field from the
+#           schema can be set. Add `privacy_email` when a site has no delete button but publishes a
+#           privacy/DPO contact; Exposure Watch addresses its legal request drafts there.
+#           Every new or changed entry needs `verified: YYYY-MM-DD` (the day you checked it by hand).
+#
+# Keep both lists alphabetical.
+
+aliases:
+  deliveroo.com: deliveroo
+  firefox.com: firefox
+  garmin.com: garmin
+  office365.com: microsoft-account
+  outlook.com: microsoft-account
+  hotmail.com: microsoft-account
+  protonmail.ch: proton
+
+sites: []

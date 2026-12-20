@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Account deletion dataset",
+  "type": "object",
+  "required": [
+    "schema",
+    "count",
+    "sites"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "upstream": {
+      "type": "object"
+    },
+    "count": {
+      "type": "integer"
+    },
+    "sites": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "url",
+          "difficulty",
+          "domains",
+          "source"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "Stable slug of the name"
+          },
+          "name": {
+            "type": "string"
+          },
+          "domains": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "description": "Lowercase, no scheme or www."
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Deletion page, or the help page that explains deletion"
+          },
+          "difficulty": {
+            "enum": [
+              "easy",
+              "medium",
+              "hard",
+              "limited",
+              "impossible"
+            ]
+          },
+          "notes": {
+            "type": "string",
+            "description": "Steps or consequences, Markdown links allowed"
+          },
+          "email": {
+            "type": "string",
+            "description": "Address that takes account-deletion requests"
+          },
+          "email_subject": {
+            "type": "string"
+          },
+          "email_body": {
+            "type": "string"
+          },
+          "privacy_email": {
+            "type": "string",
+            "description": "Privacy officer / DPO contact for legal deletion requests (local addition)"
+          },
+          "verified": {
+            "type": "string",
+            "format": "date",
+            "description": "Last manual check of a local addition"
+          },
+          "source": {
+            "enum": [
+              "jdm",
+              "local",
+              "jdm+local"
+            ]
+          },
+          "link": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "ok",
+                  "blocked",
+                  "dead",
+                  "error"
+                ]
+              },
+              "checked": {
+                "type": "string",
+                "format": "date"
+              },
+              "final_url": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
