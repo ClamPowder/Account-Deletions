@@ -1,0 +1,33 @@
+name: weekly refresh
+on:
+  schedule:
+    - cron: "17 9 * * 1"   # Mondays 09:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Pull latest JustDeleteMe
+        run: |
+          git clone --depth 1 https://github.com/jdm-contrib/jdm.git /tmp/jdm
+          python sync_upstream.py /tmp/jdm
+      - run: python build.py && python validate.py
+      - name: Check deletion links
+        run: python check_links.py
+        continue-on-error: true
+      - run: python build.py   # fold link status into dist/
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: weekly-refresh
+          title: "Weekly refresh: upstream sync + link check"
+          commit-message: "Weekly refresh: upstream sync + link check"
+          body-path: status/broken.md
+          delete-branch: true
