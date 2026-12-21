@@ -593,6 +593,14 @@
         "domains": ["aibankstatement.com"]
     },
     {
+        "name": "AI Checker Humanizer",
+        "url": "https://aicheckerhumanizer.com/privacy",
+        "notes": "Email support from the address on your account. They reply within 30 days. Any subscription is cancelled when the account is deleted.",
+        "difficulty": "hard",
+        "email": "support@aicheckerhumanizer.com",
+        "domains": ["aicheckerhumanizer.com"]
+    },
+    {
         "name": "AI Flux Krea Image Generator",
         "url": "https://aifluxkrea.com/privacy",
         "notes": "Send an email requesting account deletion and wait a few days for processing.",
@@ -1497,7 +1505,8 @@
         "name": "ARD",
         "url": "https://accounts.ard.de/konto/loeschen",
         "difficulty": "easy",
-        "notes_de": "In den Accounteinstellungen ist der Menüpunkt Datenschutz und dort der Punkt Account löschen. Dort einfach Passwort eingeben und auf \"Konto unwiderruflich löschen\" klicken.",
+        "notes": "In the account settings, go to the 'Privacy' menu and then select 'Delete Account'. Simply enter your password and click 'Permanently delete account'.",
+        "notes_de": "In die Accounteinstellungen gehen, dort in den Menüpunkt 'Datenschutz' und dort auf 'Account löschen'. Dann einfach Passwort eingeben und auf 'Konto unwiderruflich löschen' klicken.",
         "domains": [
             "accounts.ard.de",
             "ard.de",
@@ -9089,6 +9098,7 @@
         "name": "Greensurance",
         "url": "https://greensurance.digitalerversicherungsmanager.de/mein-konto/loeschen",
         "difficulty": "easy",
+        "notes": "Go to the account settings and then click Delete account at the bottom of the tab, then on Yes, delete now",
         "notes_de": "In die Kontoeinstellungen gehen und dann unter dem Reiter Persönliche Daten unten auf Konto löschen klicken, danach auf Ja, jetzt löschen",
         "domains": [
             "greensurance.de",
@@ -9815,6 +9825,20 @@
             "boards.holopin.io",
             "docs.holopin.io",
             "holopin.me"
+        ]
+    },
+    {
+        "name": "Home Assistant Link / Nabu Casa",
+        "url": "https://account.nabucasa.com/settings",
+        "difficulty": "easy",
+        "notes": "Log in to your account ⮕ 'Account settings' ⮕ 'Delete Account' ⮕ Enter your email ⮕ 'Delete Account'",
+        "domains":[
+            "nabucasa.com",
+            "account.nabucasa.com",
+            "support.nabucasa.com",
+            "home-assistant.io",
+            "homeassistant.local",
+            "openhomefoundation.org"
         ]
     },
     {
@@ -16772,6 +16796,17 @@
         "notes": "Profile ⮕ settings ⮕ account ⮕ edit ⮕ select a reason ⮕ deactivate",
         "notes_tr": "\"Profil\" \"Ayarlar\" \"Hesap\" \"Düzenle\" \"Sebep seçin\" \"Devre dışı bırak\"",
         "domains": ["peopleperhour.com"]
+    },
+    {
+        "name": "PepeHost",
+        "url": "https://pepehost.eu/docs/Privacy-Policy.pdf",
+        "difficulty": "hard",
+        "email": "kontakt@pepehost.pl",
+        "email_body": "Please delete my PepeHost account. I sign in with XXXXXX.",
+        "domains": [
+            "pepehost.eu",
+            "pepehost.pl"
+        ]
     },
     {
         "name": "Perfect Panel",
