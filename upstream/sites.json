@@ -94,6 +94,13 @@
         "domains": ["1xbet.com"]
     },
     {
+        "name": "23andMe",
+        "url": "https://support.23andme.org/hc/en-us/articles/42964416955543-Requesting-23andMe-Account-Closure",
+        "difficulty": "medium",
+        "notes": "Request the closure in your Account Settings, then confirm it from the email 23andMe sends you. It can't be undone, so download your raw data first. Stored samples are discarded, and some limited information is kept.",
+        "domains": ["23andme.com"]
+    },
+    {
         "name": "280daily",
         "url": "https://280daily.com/settings/delete",
         "difficulty": "easy",
@@ -593,6 +600,14 @@
         "domains": ["aibankstatement.com"]
     },
     {
+        "name": "AI Checker Humanizer",
+        "url": "https://aicheckerhumanizer.com/privacy",
+        "notes": "Email support from the address on your account. They reply within 30 days. Any subscription is cancelled when the account is deleted.",
+        "difficulty": "hard",
+        "email": "support@aicheckerhumanizer.com",
+        "domains": ["aicheckerhumanizer.com"]
+    },
+    {
         "name": "AI Flux Krea Image Generator",
         "url": "https://aifluxkrea.com/privacy",
         "notes": "Send an email requesting account deletion and wait a few days for processing.",
@@ -624,6 +639,13 @@
         "difficulty": "easy",
         "notes": "Scroll to the bottom of the account info page and click the link.",
         "domains": ["aimlabs.com"]
+    },
+    {
+        "name": "Aimosti",
+        "url": "https://www.aimosti.com/account#delete-account",
+        "difficulty": "easy",
+        "notes": "Sign in, type DELETE under 'Delete my account' and confirm. Genome data, reports and uploaded files are deleted. A de-identified record of orders and consents, without genetic data, is kept for about six years.",
+        "domains": ["aimosti.com"]
     },
     {
         "name": "aiqfome",
@@ -1440,6 +1462,31 @@
         "domains": ["ara.cat"]
     },
     {
+        "name": "ArabyBot",
+        "url": "https://arabybot.com/delete-account?lang=en",
+        "url_ar": "https://arabybot.com/delete-account",
+        "difficulty": "easy",
+        "notes": "In the ArabyBot app open your account and choose 'Delete account' at the bottom, then type your password, or your email address if you signed up with Google or Facebook. Deletion is immediate. Without the app, send a request from your account's email address.",
+        "domains": [
+            "arabybot.com",
+            "app.arabybot.com"
+        ]
+    },
+    {
+        "name": "ArabyHost",
+        "url": "https://arabyhost.com/en/help/close-account/",
+        "url_ar": "https://arabyhost.com/help/close-account/",
+        "email": "support@arabyhost.com",
+        "email_subject": "Delete my account",
+        "email_body": "Please delete my account and its data. The email address of my account is XXXXXX.",
+        "difficulty": "hard",
+        "notes": "Write from the email address of your account. Download your files and transfer the domains you want to keep first, because deleted files can't be restored.",
+        "domains": [
+            "arabyhost.com",
+            "panel.arabyhost.com"
+        ]
+    },
+    {
         "name": "Arc",
         "url": "https://resources.arc.net/hc/en-us/articles/22351623346327-Delete-My-Arc-Account",
         "difficulty": "medium",
@@ -1497,7 +1544,8 @@
         "name": "ARD",
         "url": "https://accounts.ard.de/konto/loeschen",
         "difficulty": "easy",
-        "notes_de": "In den Accounteinstellungen ist der Menüpunkt Datenschutz und dort der Punkt Account löschen. Dort einfach Passwort eingeben und auf \"Konto unwiderruflich löschen\" klicken.",
+        "notes": "In the account settings, go to the 'Privacy' menu and then select 'Delete Account'. Simply enter your password and click 'Permanently delete account'.",
+        "notes_de": "In die Accounteinstellungen gehen, dort in den Menüpunkt 'Datenschutz' und dort auf 'Account löschen'. Dann einfach Passwort eingeben und auf 'Konto unwiderruflich löschen' klicken.",
         "domains": [
             "accounts.ard.de",
             "ard.de",
@@ -7058,6 +7106,14 @@
         "domains": ["familysearch.org"]
     },
     {
+        "name": "FamilyTreeDNA",
+        "url": "https://help.familytreedna.com/hc/en-us/articles/4419316976783-Data-Deletion",
+        "difficulty": "hard",
+        "notes": "Email the request from your account's primary address. Give the tester's full name and the kit number if you know it, and confirm that you understand the deletion is permanent. The stored DNA sample is destroyed too.",
+        "email": "deletemydata@familytreedna.com",
+        "domains": ["familytreedna.com"]
+    },
+    {
         "name": "Fanatical",
         "url": "https://www.fanatical.com/en/account/login",
         "difficulty": "easy",
@@ -7435,6 +7491,23 @@
             "flipboard.com",
             "about.flipboard.com",
             "accounts.flipboard.com"
+        ]
+    },
+    {
+        "name": "FlixBus",
+        "url": "https://support.flixbus.com/global/en/customer-account#personal-data-delete-account",
+        "url_de": "https://support.flixbus.com/de/de/mein-konto-verwalten#meine-pers%C3%B6nlichen-daten-%C3%A4ndern-oder-mein-konto-l%C3%B6schen",
+        "difficulty": "medium",
+        "notes": "In the FlixBus app, go to 'My Account', then 'Settings', tap 'Delete Your Account' and confirm. Without the app, send an email from the address associated with your account or contact customer service via the chat on the linked page.",
+        "notes_de": "Gehe in der FlixBus App auf 'Mein Konto', dann auf 'Einstellungen', tippe auf 'Dein Konto löschen' und bestätige. Ohne die App kannst du eine E-Mail von der mit deinem Konto verknüpften Adresse senden oder den Kundenservice über den Chat auf der verlinkten Seite kontaktieren.",
+        "email": "data.protection@flixbus.com",
+        "email_subject": "FlixBus Account Deletion Request",
+        "email_body": "Please delete my FlixBus customer account and all personal data associated with it. My account is registered to this email address.",
+        "domains": [
+            "flixbus.com",
+            "flixbus.de",
+            "flixbus.fr",
+            "flixbus.co.uk"
         ]
     },
     {
@@ -9056,6 +9129,14 @@
         ]
     },
     {
+        "name": "Grana",
+        "url": "https://grana.com.vc/configuracoes",
+        "difficulty": "easy",
+        "notes": "Log in, scroll to the bottom of the linked page, click \"Excluir Minha Conta\" and follow the confirmation steps. You will be asked to type \"excluir conta\" and enter your password. Your email may stay reserved for some time and can't be reused.",
+        "notes_pt-BR": "Faça login, role até o fim da página do link, clique em \"Excluir Minha Conta\" e siga as etapas de confirmação. Será preciso digitar \"excluir conta\" e informar sua senha. Seu e-mail pode ficar reservado por um período e não poderá ser reutilizado.",
+        "domains": ["grana.com.vc"]
+    },
+    {
         "name": "Gravatar",
         "url": "https://gravatar.com",
         "difficulty": "impossible",
@@ -9089,6 +9170,7 @@
         "name": "Greensurance",
         "url": "https://greensurance.digitalerversicherungsmanager.de/mein-konto/loeschen",
         "difficulty": "easy",
+        "notes": "Go to the account settings and then click Delete account at the bottom of the tab, then on Yes, delete now",
         "notes_de": "In die Kontoeinstellungen gehen und dann unter dem Reiter Persönliche Daten unten auf Konto löschen klicken, danach auf Ja, jetzt löschen",
         "domains": [
             "greensurance.de",
@@ -9532,6 +9614,13 @@
         ]
     },
     {
+        "name": "Heimziel",
+        "url": "https://heimziel.de/konto-loeschen",
+        "difficulty": "easy",
+        "notes": "Log in at heimziel.de/konto and choose 'Konto löschen' at the bottom of the page. In the app, open 'Konto', tap 'Konto löschen' and confirm.",
+        "domains": ["heimziel.de"]
+    },
+    {
         "name": "HelloFax",
         "url": "https://www.hellofax.com/home/myAccount",
         "difficulty": "easy",
@@ -9818,6 +9907,20 @@
         ]
     },
     {
+        "name": "Home Assistant Link / Nabu Casa",
+        "url": "https://account.nabucasa.com/settings",
+        "difficulty": "easy",
+        "notes": "Log in to your account ⮕ 'Account settings' ⮕ 'Delete Account' ⮕ Enter your email ⮕ 'Delete Account'",
+        "domains":[
+            "nabucasa.com",
+            "account.nabucasa.com",
+            "support.nabucasa.com",
+            "home-assistant.io",
+            "homeassistant.local",
+            "openhomefoundation.org"
+        ]
+    },
+    {
         "name": "The Home Depot",
         "url": "https://www.homedepot.com/myaccount/profile/closeAccount",
         "difficulty": "easy",
@@ -9949,6 +10052,14 @@
             "help.hotstar.com",
             "hotstar.com"
         ]
+    },
+    {
+        "name": "HousingAnywhere",
+        "url": "https://housinganywhere.com/my/profile/edit",
+        "difficulty": "easy",
+        "notes": "Sign in and click 'Delete account' on the linked page.",
+        "notes_de": "Melde dich an und klicke auf der verlinkten Seite auf 'Delete account'.",
+        "domains": ["housinganywhere.com"]
     },
     {
         "name": "Houzz",
@@ -10689,6 +10800,16 @@
             "archive.org",
             "web.archive.org",
             "openlibrary.org"
+        ]
+    },
+    {
+        "name": "InternetData",
+        "url": "https://app.internetdata.io/settings/account/privacy",
+        "difficulty": "easy",
+        "notes": "Click \"Delete account\" at the bottom of the page and type your email address to confirm. If you have a paid plan, set it to cancel first.",
+        "domains": [
+            "internetdata.io",
+            "app.internetdata.io"
         ]
     },
     {
@@ -12433,6 +12554,13 @@
         "domains": ["livingcrafts.de"]
     },
     {
+        "name": "Living DNA",
+        "url": "https://support.livingdna.com/hc/en-us/articles/360016598000-How-do-I-delete-my-account",
+        "difficulty": "medium",
+        "notes": "Under Profiles, select the first 'Delete' button and 'Proceed with deletion', then confirm with your password and a one-time code. Don't delete single profiles first, as that can delay it. The stored DNA sample is destroyed too.",
+        "domains": ["livingdna.com"]
+    },
+    {
         "name": "Lnk.Bio",
         "url": "https://help.lnk.bio/en/articles/4300436-how-do-i-delete-my-account",
         "difficulty": "hard",
@@ -13360,6 +13488,17 @@
         "domains": ["medibang.com"]
     },
     {
+        "name": "MEDION",
+        "url": "https://www.medion.com/de/shop/datenschutz",
+        "difficulty": "hard",
+        "notes": "Send an email from the address associated with your account and request the deletion of your account and personal data. You will lose access to your product registrations and support cases. Order data may be retained where required by law.",
+        "notes_de": "Sende eine E-Mail von der mit deinem Konto verknüpften Adresse und bitte um die Löschung deines Kontos und deiner personenbezogenen Daten. Du verlierst dadurch den Zugriff auf deine Produktregistrierungen und Serviceanfragen. Bestelldaten können aufgrund gesetzlicher Pflichten weiter aufbewahrt werden.",
+        "email": "datenschutz@medion.com",
+        "email_subject": "MEDION Account Deletion Request",
+        "email_body": "Please delete my MEDION account and all personal data associated with it. My account is registered to this email address.",
+        "domains": ["medion.com"]
+    },
+    {
         "name": "Medium",
         "url": "https://medium.com/me/settings",
         "difficulty": "easy",
@@ -14053,6 +14192,13 @@
         ]
     },
     {
+        "name": "MockupWrap",
+        "url": "https://mockupwrap.com/privacy#deletion",
+        "difficulty": "easy",
+        "notes": "Sign in, open Account settings, click \"Delete account\" at the bottom of the page, and type DELETE to confirm (requires a sign-in within the last 15 minutes). If you have an active Pro subscription, cancel renewal in Plan & billing and wait for paid access to end first, or email support@mockupwrap.com. Deleting your account permanently removes your account, favorites, and saved scene sets.",
+        "domains": ["mockupwrap.com"]
+    },
+    {
         "name": "Modrinth",
         "url": "https://modrinth.com/settings/account",
         "difficulty": "easy",
@@ -14258,6 +14404,13 @@
             "moonpig.com",
             "moonpig.co.uk"
         ]
+    },
+    {
+        "name": "Moot",
+        "url": "https://moot.fyi/settings#account-deletion",
+        "difficulty": "easy",
+        "notes": "Under 'Your data', select 'Delete account' and confirm. Public posts and comments may remain under an anonymous author.",
+        "domains": ["moot.fyi"]
     },
     {
         "name": "Moovit",
@@ -14683,6 +14836,18 @@
         "difficulty": "hard",
         "notes": "You have to create a support case to delete your account",
         "domains": ["myparcel.nl"]
+    },
+    {
+        "name": "MyProtein",
+        "url": "https://www.myprotein.com/c/customer-services/privacy-and-security/",
+        "url_de": "https://de.myprotein.com/c/customer-services/privacy-and-security/",
+        "difficulty": "hard",
+        "notes": "Send an email from the address associated with your account and request the deletion of your account and personal data. Purchase records may be retained for invoicing, tax and warranty purposes.",
+        "notes_de": "Sende eine E-Mail von der mit deinem Konto verknüpften Adresse und bitte um die Löschung deines Kontos und deiner personenbezogenen Daten. Kaufbelege können für Rechnungs-, Steuer- und Garantiezwecke aufbewahrt werden.",
+        "email": "customer.experience@thehutgroup.com",
+        "email_subject": "MyProtein Account Deletion Request",
+        "email_body": "Please delete my MyProtein account and all personal data associated with it. My account is registered to this email address.",
+        "domains": ["myprotein.com"]
     },
     {
         "name": "MyScript",
@@ -16774,6 +16939,17 @@
         "domains": ["peopleperhour.com"]
     },
     {
+        "name": "PepeHost",
+        "url": "https://pepehost.eu/docs/Privacy-Policy.pdf",
+        "difficulty": "hard",
+        "email": "kontakt@pepehost.pl",
+        "email_body": "Please delete my PepeHost account. I sign in with XXXXXX.",
+        "domains": [
+            "pepehost.eu",
+            "pepehost.pl"
+        ]
+    },
+    {
         "name": "Perfect Panel",
         "url": "https://perfectpanel.com",
         "difficulty": "impossible",
@@ -17098,6 +17274,13 @@
         "domains": ["pixmind.io"]
     },
     {
+        "name": "PixNano",
+        "url": "https://pixnano.com/account",
+        "difficulty": "easy",
+        "notes": "Sign in with Google on your account page to delete your account. Deleting your account removes uploaded images, AI job history, and generated output files, while de-identified order and billing records may be retained where required by law. See the [Privacy Policy](https://pixnano.com/privacy) for details.",
+        "domains": ["pixnano.com"]
+    },
+    {
         "name": "Pixum",
         "url": "https://int.pixum.com/service/delete-account",
         "difficulty": "hard",
@@ -17353,6 +17536,14 @@
         "difficulty": "hard",
         "notes": "On their Support page, log in and create a new ticket with Ticket Type 'Support Requests' and Sub Type 'Account Deletion' to request account deletion.",
         "domains": ["pokemmo.com"]
+    },
+    {
+        "name": "PokeSuite",
+        "url": "https://www.pokesuite.com/privacy",
+        "difficulty": "hard",
+        "notes": "Email from the Google account address used to sign in to request deletion of your synced Trainer profile and album data. Local browser progress can be cleared in browser settings.",
+        "email": "contact@pokesuite.com",
+        "domains": ["pokesuite.com"]
     },
     {
         "name": "Pokémon GO",
@@ -18061,6 +18252,14 @@
         "domains": ["racknerd.com"]
     },
     {
+        "name": "Radar do Investidor",
+        "url": "https://radardoinvestidor.com.br/conta",
+        "difficulty": "easy",
+        "notes": "Log in, scroll to the bottom of the linked page, click \"Excluir Minha Conta\" and follow the confirmation steps. You will be asked to type \"excluir conta\" and enter your password.",
+        "notes_pt-BR": "Faça login, role até o fim da página do link, clique em \"Excluir Minha Conta\" e siga as etapas de confirmação. Será preciso digitar \"excluir conta\" e informar sua senha.",
+        "domains": ["radardoinvestidor.com.br"]
+    },
+    {
         "name": "radio.fr",
         "url": "https://www.radio.fr/#%2Fkonto_loeschen.jsf",
         "difficulty": "easy",
@@ -18427,6 +18626,13 @@
             "redshelf.com",
             "solve.redshelf.com"
         ]
+    },
+    {
+        "name": "ReelAds AI",
+        "url": "https://reeladsai.com/dashboard/settings",
+        "difficulty": "easy",
+        "notes": "Sign in, open Settings, choose 'Delete account…' and type DELETE to confirm. Uploads and videos are deleted and remaining credits are forfeited; order records are kept for accounting.",
+        "domains": ["reeladsai.com"]
     },
     {
         "name": "Reg.ru",
@@ -20500,6 +20706,18 @@
         "domains": ["boutique.sb29.com"]
     },
     {
+        "name": "Staffeins",
+        "url": "https://team.staffeins.de/service/loeschung-persoenlicher-daten/",
+        "difficulty": "medium",
+        "notes": "Fill out the form on the linked page and confirm the request via the email you receive. Your data will only be fully deleted once all payroll processes are completed. If you are still employed there, the request is also treated as your resignation.",
+        "notes_de": "Fülle das Formular auf der verlinkten Seite aus und bestätige die Anfrage über die E-Mail, die du erhältst. Deine Daten werden erst vollständig gelöscht, wenn alle Abrechnungsvorgänge abgeschlossen sind. Falls du dort noch beschäftigt bist, gilt die Anfrage gleichzeitig als Kündigung.",
+        "domains": [
+            "staffeins.de",
+            "staffeins.app",
+            "webeins.net"
+        ]
+    },
+    {
         "name": "Stake",
         "url": "https://trading.hellostake.com/platform/update-profile/close-account",
         "difficulty": "easy",
@@ -21154,6 +21372,16 @@
         "notes": "You have to mail them requesting deletion or tap the \"Delete your account\" button in the Mobile App Settings screen.",
         "email": "tommy@surveytime.io",
         "domains": ["surveytime.io"]
+    },
+    {
+        "name": "SV Number",
+        "url": "https://sms-verification-number.com/en/user/profile/",
+        "difficulty": "easy",
+        "notes": "Sign in, open your profile page, press the delete profile button and confirm. Deletion cannot be undone. Spend or request a refund of any balance first.",
+        "domains": [
+            "sms-verification-number.com",
+            "sv-number.com"
+        ]
     },
     {
         "name": "Svbtle",
@@ -23548,6 +23776,16 @@
             "voxtelesys.com",
             "portal.voxtelesys.net",
             "voxtelesys.net"
+        ]
+    },
+    {
+        "name": "VPNDetection",
+        "url": "https://app.vpndetection.io/settings/account/privacy",
+        "difficulty": "easy",
+        "notes": "Click \"Delete account\" at the bottom of the page and type your email address to confirm. If you have a paid plan, set it to cancel first.",
+        "domains": [
+            "vpndetection.io",
+            "app.vpndetection.io"
         ]
     },
     {
